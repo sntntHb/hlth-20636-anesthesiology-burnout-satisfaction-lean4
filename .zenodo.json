@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20636: Life Satisfaction and Occupational Burnout Governance in Anesthesiology and Resuscitation",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20636: Burnout in Anesthesiology and Resuscitation (Sinbukhova et al., Sklifosovsky J. Emerg. Med. Care 2019)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "occupational-burnout",
+    "anesthesiology",
+    "mental-health",
+    "hlth-20636"
+  ]
+}

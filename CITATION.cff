@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20636: Life Satisfaction and Occupational Burnout Governance in Anesthesiology and Resuscitation"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20636-anesthesiology-burnout-satisfaction-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-22"
+keywords:
+  - lean4
+  - formal-verification
+  - occupational-burnout
+  - anesthesiology
+  - mental-health
+  - hlth-20636
