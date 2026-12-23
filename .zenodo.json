@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20636: Life Satisfaction and Occupational Burnout Governance in Anesthesiology and Resuscitation",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20636: Burnout in Anesthesiology and Resuscitation (Sinbukhova et al., Sklifosovsky J. Emerg. Med. Care 2019)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20636: Life Satisfaction and Occupational Burnout Governance in Anesthesiology and Resuscitation",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20636</strong> (E. V. Sinbukhova, S. S. Petrikov, A. K. Shabanov, G. P. Plotnikov, A. Y. Lubnin, and N. I. Sinbukhova, <em>Open Questions of Life Satisfaction and Burnout in Anesthesiology and Resuscitation</em>, <em>Russian Sklifosovsky Journal of Emergency Medical Care</em>, 2019, DOI: 10.23934/2223-9022-2019-8-3-266-273), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Life Satisfaction and Occupational Burnout Governance in Anesthesiology and Resuscitation</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>acute_care_workload_burnout_reduction</code> shows that for cohort scale <code>W &gt; 0</code>, lowering the adverse rate from <code>b0</code> to <code>b1</code> (<code>b1 &lt; b0</code>) yields an exact reduction of <code>W(b0 − b1) &gt; 0</code>; (2) <code>shift_recovery_attrition_cost_reach</code> (shift recovery attrition cost reach) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (3) <code>clinician_wellbeing_program_net_value</code> characterizes the net-benefit threshold <code>0 &lt; q·L − cW ↔ cW &lt; q·L</code>; (4) <code>anesthesiology_department_retention_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · q0 i) &lt; finSum (fun i =&gt; N i · q1 i)</code>). A concrete exact-rational witness <code>anesthesiology_burnout_satisfaction_witness</code> over <code>RatQ</code> verifies <code>B = 6000, p0 = 150, p1 = 50</code> satisfying <code>B / p1 − B / p0 = 80 ∧ B / p0 &lt; B / p1</code>.</p><p>All proofs are machine-checked in <code>AnesthesiologyBurnoutSatisfactionResolution.lean</code> (1,165 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20636-anesthesiology-burnout-satisfaction-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "anesthesiology",
     "mental-health",
     "hlth-20636"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.23934/2223-9022-2019-8-3-266-273",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
